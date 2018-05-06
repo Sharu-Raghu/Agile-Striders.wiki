@@ -27,5 +27,14 @@ regarding main events around campus and deadlines of assignments, tests and fina
 The powerpoint presentation Will have more detailed explanation on the prototype of this Android Application. 
 The file is attached to this link also - Design and concept.
 
+## Android Technologies
+ - Android studio 3.1
+      > Java 
+      > Xml 
+      > Constraint Layout
+ - Firebase  
+ - Photoshop
+   
 ## Important note:
 The "google-services.json" file is modified and project info is removed for security purpose. To use this project you may need to import "google-services.json" file from your own Firebase Project.
+
