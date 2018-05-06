@@ -1,4 +1,3 @@
-Welcome to the Agile-Striders wiki!
 # Agile Striders 
 Source Code will be updated regularly. Currently in Progress (few more activities to go + Bug Fixes)
 
